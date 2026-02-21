@@ -66,9 +66,7 @@ public class Role implements GrantedAuthority {
 	public Set<Role> getRoles() {
 		return roles;
 	}
-//	   public void addRole(Role role) {
-//	    	roles.add(role);
-//	    }
+
 	    
 		public boolean hasRole(String roleName) {
 			for (Role role : roles) {
